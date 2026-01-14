@@ -1,0 +1,3 @@
+Index seek on idx_orders_customer_id
+Rows examined: 1
+Extra: Using index condition
