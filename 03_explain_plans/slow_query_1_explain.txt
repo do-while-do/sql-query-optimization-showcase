@@ -1,0 +1,4 @@
+Full table scan
+Rows examined: 120,000
+Filtered: 0.5%
+Extra: Using where
